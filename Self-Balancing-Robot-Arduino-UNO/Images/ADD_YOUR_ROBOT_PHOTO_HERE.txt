@@ -1,0 +1,1 @@
+Add your own real photograph of the physical robot to this folder. Do not use the tutorial thumbnail as if it were your own build.

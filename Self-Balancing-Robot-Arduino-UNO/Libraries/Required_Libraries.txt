@@ -1,0 +1,6 @@
+Arduino IDE libraries:
+- Adafruit MPU6050
+- Adafruit Unified Sensor
+- Adafruit BusIO (dependency)
+
+Install through Arduino IDE > Sketch > Include Library > Manage Libraries.
