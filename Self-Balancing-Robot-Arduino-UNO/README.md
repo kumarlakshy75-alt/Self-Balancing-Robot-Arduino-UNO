@@ -74,3 +74,6 @@ This repository documents an Arduino-based learning project. The linked tutorial
 ## License
 
 The independent starter code and documentation are released under the MIT License. Third-party names, tutorial material and hardware-library copyrights remain with their respective owners.
+## Project Images
+
+![Self Balancing Robot](Images/circuit-diagram.webp)
